@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Личный кабинет</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="catalog.html">Каталог курсов</a>
+            <a href="transition.html">Личный кабинет</a>
+        </nav>
+    </header>
+
+    <section class="cabinet">
+        <div class="container cabinet-layout">
+
+            <aside class="sidebar">
+                <h2>Кабинет администратора</h2>
+
+                <nav class="sidebar-menu">
+                    <a href="#constructor" class="active">Конструктор</a>
+                    <a href="#library">Библиотека</a>
+                    <a href="#purpose">Назначение</a>
+                </nav>
+            </aside>
+
+            <main class="cabinet-content">
+
+                <section>
+                    <div class="admin-cards">
+
+                        <div class="admin-card">
+                            <img src="images/admicon1.svg" alt="">
+                            <h4>Конструктор курсов</h4>
+                            <p>Создание и редактирование учебных программ</p>
+                            <button class="btn">Создать курс</button>
+                        </div>
+
+                        <div class="admin-card">
+                            <img src="images/admicon2.svg" alt="">
+                            <h4>Управление пользователями</h4>
+                            <p>Группы студентов, преподаватели</p>
+                            <button class="btn btn light">Управлять</button>
+                        </div>
+
+                        <div class="admin-card">
+                            <img src="images/admicon3.svg" alt="">
+                            <h4>Библиотека материалов</h4>
+                            <p>Лекции, тесты, методички</p>
+                            <button class="btn btn light">Перейти</button>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section id="constructor">
+                    <div class="cabinet-header">
+                        <h3>Конструктор курса</h3>
+                        <a class="link">Все курсы →</a>
+                    </div>
+                    <div class="constructor-layout">
+
+                        <div class="constructor-left">
+
+                            <div class="module-card">
+                                <input type="text" placeholder="Название модуля....">
+
+                                <div class="type-buttons">
+                                    <button class="type active">Лекция</button>
+                                    <button class="type">Тест</button>
+                                    <button class="type">Файл</button>
+                                    <button class="type">Видео</button>
+                                </div>
+                            </div>
+
+                            <div class="upload-card">
+                                <img src="images/clip.svg">
+                                <p>Прикрепить материал из библиотеки</p>
+                            </div>
+
+                            <div class="upload-card">
+                                <img src="images/file.svg">
+                                <p>Загрузить</p>
+                            </div>
+
+                            <div class="date-card">
+                                <h4>Выбрать дату:</h4>
+
+                                <div class="date-row">
+                                    <label>Начало: <input type="text" placeholder="дд.мм.гггг"></label>
+                                    <label>Конец: <input type="text" placeholder="дд.мм.гггг"></label>
+                                </div>
+
+                                <div class="reminder">
+                                    <p>Напоминание</p>
+                                    <div class="reminder-row">
+                                        <span>Добавить рассылку уведомлений всем пользователям</span>
+                                        <img src="images/empty.svg" class="checkbox">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <p class="add-module">+ Добавить модуль</p>
+
+                        </div>
+
+                        <div class="constructor-right">
+
+
+                            <h3 class="constructor-title">Управление группами</h3>
+
+                            <div class="group-card">
+
+                                <div class="group-header">
+                                    <img src="images/folder.svg" alt="">
+                                    <span>Группа А</span>
+                                    <img src="images/arrow.svg" class="arrow" alt="">
+                                </div>
+
+                                <div class="group-content">
+                                    <p class="student">Иванов И.И.</p>
+                                    <p class="student">Петров П.П.</p>
+
+                                    <button class="add-btn">+ Добавить</button>
+
+                                    <div class="upload-block">
+                                        <img src="images/download.svg" alt="">
+                                        <span>Загрузить</span>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <button class="btn light">Создать группу</button>
+
+                            <div class="download-card">
+                                <img src="images/download.svg" alt="">
+                                <span>Скачать ведомость</span>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section id="library">
+                    <div class="library-card">
+
+                        <div class="library-header">
+                            <h3>Библиотека материалов</h3>
+                            <button class="btn">Добавить</button>
+                        </div>
+
+                        <div class="library-tabs">
+                            <span class="tab active">Лекции</span>
+                            <span class="tab">Файлы</span>
+                            <span class="tab">Видео</span>
+                            <span class="tab">Тесты</span>
+                        </div>
+
+                        <div class="library-content">
+                            <p>Лекция 1. “Что такое цифровой маркетинг”</p>
+                            <p>Лекция 1. “Что такое цифровой маркетинг”</p>
+                            <p>Лекция 1. “Что такое цифровой маркетинг”</p>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section id="purpose">
+                    <div class="assign-card">
+                        <h3>Быстрое назначение</h3>
+
+                        <div class="assign-form">
+
+                            <div class="form-group">
+                                <label>Курс</label>
+                                <select>
+                                    <option>Выберите курс</option>
+                                    <option>Цифровой маркетинг</option>
+                                    <option>Веб-разработка</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Преподаватель</label>
+                                <select>
+                                    <option>Выберите преподавателя</option>
+                                    <option>Иван Иванов</option>
+                                    <option>Мария Петрова</option>
+                                </select>
+                            </div>
+
+                            <button class="btn btn-light">Сохранить</button>
+
+                        </div>
+
+                    </div>
+                </section>
+
+            </main>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div class="footer-top">
+                <p>
+                    Главный корпус:<br>
+                    Самарская область,<br>
+                    г. Тольятти, ул. Пушкина, 120
+                </p>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-links">
+                    <a href="index.html">Главная</a>
+                    <a href="catalog.html">Каталог курсов</a>
+                </div>
+
+                <div class="footer-links">
+                    <a href="transition.html">Личный кабинет</a>
+                </div>
+
+                <div class="footer-contacts">
+                    <p>Телефон приемной комиссии - <br> 8 (888) 88-88-88</p>
+                    <p>Email: company_name@yandex.ru</p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

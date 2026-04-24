@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Личный кабинет</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html">Главная</a>
+            <a href="catalog.html">Каталог курсов</a>
+            <a href="transition.html">Личный кабинет</a>
+        </nav>
+    </header>
+
+    <section class="cabinet">
+        <div class="container cabinet-layout">
+
+            <aside class="sidebar">
+                <h2>Кабинет преподавателя</h2>
+
+                <nav class="sidebar-menu">
+                    <a href="#groups" class="active">Группы</a>
+                    <a href="#journal">Журнал</a>
+                    <a href="#scan">Проверка</a>
+                    <a href="#duty">Долги</a>
+                    <a href="#raiting">Рейтинг</a>
+                </nav>
+            </aside>
+
+            <main class="cabinet-content">
+
+                <section id="groups">
+                    <div class="cabinet-header">
+                        <h3>Группы</h3>
+                        <a class="link">Все группы →</a>
+                    </div>
+                    <div class="groups-list">
+
+                        <div class="group-card">
+                            <h4>Группа A</h4>
+                            <p class="muted">Цифровой маркетинг</p>
+                            <p class="muted">12 студентов</p>
+
+                            <button class="btn light">Перейти</button>
+                        </div>
+
+                        <div class="group-card">
+                            <h4>Группа Б</h4>
+                            <p class="muted">Цифровой маркетинг</p>
+                            <p class="muted">10 студентов</p>
+
+                            <button class="btn light">Перейти</button>
+                        </div>
+
+                        <div class="group-card">
+                            <h4>Группа A</h4>
+                            <p class="muted">Рекрутинг</p>
+                            <p class="muted">8 студентов</p>
+
+                            <button class="btn light">Перейти</button>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section id="journal">
+                    <div class="cabinet-header">
+                        <h3>Журнал успеваемости</h3>
+                        <a class="link">Все группы →</a>
+                    </div>
+                    <div class="journal-filters">
+                        <select>
+                            <option>Группа В</option>
+                            <option>Группа А</option>
+                            <option>Группа Б</option>
+                            <option>Группа Г</option>
+                        </select>
+
+                        <select>
+                            <option>Цифровой маркетинг</option>
+                            <option>Рекрутинг</option>
+                            <option>Веб-разработка</option>
+                            <option>Аналитика данных</option>
+                        </select>
+                    </div>
+
+                    <div class="journal-card">
+
+                        <div class="journal-header">
+                            <span>Студент</span>
+                            <span>Задания</span>
+                            <span>Оценка</span>
+                        </div>
+
+                        <div class="journal-row">
+                            <div class="student">
+                                <img src="images/man.svg">
+                                <span>Дмитрий Журавлев</span>
+                            </div>
+                            <span>Практическая работа 1.</span>
+                            <span class="grade green">5</span>
+                        </div>
+
+                        <div class="journal-row">
+                            <div class="student">
+                                <img src="images/man.svg">
+                                <span>Дмитрий Журавлев</span>
+                            </div>
+                            <span>Практическая работа 1.</span>
+                            <span class="grade orange">4</span>
+                        </div>
+
+                        <div class="journal-row">
+                            <div class="student">
+                                <img src="images/man.svg">
+                                <span>Дмитрий Журавлев</span>
+                            </div>
+                            <span>Практическая работа 1.</span>
+                            <span class="grade red">3</span>
+                        </div>
+
+                        <div class="journal-row">
+                            <div class="student">
+                                <img src="images/man.svg">
+                                <span>Дмитрий Журавлев</span>
+                            </div>
+                            <span>Практическая работа 1.</span>
+                            <span class="grade red">2</span>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section id="scan">
+                    <div class="cabinet-header">
+                        <h3>Проверка</h3>
+                    </div>
+                    <div class="check-card">
+                        <div class="check-left">
+                            <h4>Воронцова Анастасия</h4>
+
+                            <div class="file">
+                                <img src="images/file.svg" alt="">
+                                <div>
+                                    <p>Задание.pdf</p>
+                                    <span class="file-size">2,5 Мб</span>
+                                </div>
+                            </div>
+
+                            <button class="btn light">Отменить</button>
+                        </div>
+
+                        <div class="check-right">
+                            <p>Отправлено: <span class="date">20 марта, 12:45</span></p>
+
+                            <label>Комментарий:</label>
+                            <textarea></textarea>
+
+                            <label>Оценка:</label>
+                            <input type="text">
+
+                            <button class="btn btn-primary">Оценить</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="duty">
+                    <div class="cabinet-header">
+                        <h3>Долги</h3>
+                    </div>
+                    <div class="duty-card">
+                        <div class="duty-row">
+                            <span class="student">Семенов Игорь</span>
+                            <span class="task">Практическая работа №2.</span>
+                        </div>
+
+                        <div class="duty-row">
+                            <span class="student">Семенов Игорь</span>
+                            <span class="task">Практическая работа №2.</span>
+                        </div>
+
+                        <div class="duty-row">
+                            <span class="student">Семенов Игорь</span>
+                            <span class="task">Практическая работа №2.</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="raiting">
+                    <div class="cabinet-header">
+                        <h3>Рейтинг</h3>
+                    </div>
+                    <div class="rating-card">
+                        <div class="rating-row">
+                            <span class="place first">1</span>
+                            <span class="student">Александрова Марина</span>
+                            <span class="score">Средний балл: <b>5.0</b></span>
+                        </div>
+
+                        <div class="rating-row">
+                            <span class="place second">2</span>
+                            <span class="student">Александрова Марина</span>
+                            <span class="score">Средний балл: <b>4.9</b></span>
+                        </div>
+
+                        <div class="rating-row">
+                            <span class="place third">3</span>
+                            <span class="student">Александрова Марина</span>
+                            <span class="score">Средний балл: <b>4.8</b></span>
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div class="footer-top">
+                <p>
+                    Главный корпус:<br>
+                    Самарская область,<br>
+                    г. Тольятти, ул. Пушкина, 120
+                </p>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-links">
+                    <a href="index.html">Главная</a>
+                    <a href="catalog.html">Каталог курсов</a>
+                </div>
+
+                <div class="footer-links">
+                    <a href="transition.html">Личный кабинет</a>
+                </div>
+
+                <div class="footer-contacts">
+                    <p>Телефон приемной комиссии - <br> 8 (888) 88-88-88</p>
+                    <p>Email: company_name@yandex.ru</p>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
